@@ -9,15 +9,17 @@ module.exports = defineConfig({
 
   reporter: [
     ['list'],
-    ['junit', { outputFile: 'junit.xml' }]
+    ['junit', { outputFile: 'junit.xml' }],
+    ['html', { open: 'never' }]
   ],
 
   use: {
     browserName: 'chromium',
     channel: 'msedge',
     headless: true,
-    video: 'off',
-    screenshot: 'off',
-    trace: 'off'
+
+    screenshot: 'on',
+    trace: 'on',
+    video: 'off'
   }
 });
