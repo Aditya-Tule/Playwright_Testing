@@ -1,0 +1,4 @@
+node_modules/
+junit.xml
+test-results/
+playwright-report/
