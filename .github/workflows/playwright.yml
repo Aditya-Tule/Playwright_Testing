@@ -20,8 +20,8 @@ jobs:
           node-version: '22'
       - name: Install dependencies
         run: npm install
-      - name: Install Chromium
-        run: npx playwright install --with-deps chromium
+      - name: Install Microsoft Edge
+        run: npx playwright install --with-deps msedge
       - name: Run E2E tests
         run: npx playwright test tests/e2e
       - name: Upload JUnit report
